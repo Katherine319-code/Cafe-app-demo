@@ -1,4 +1,32 @@
-{"name":"cafe-app","private":true,"version":"1.0.0","type":"module",
-"scripts":{"dev":"concurrently -k -n api,web \"tsx watch server/index.ts\" \"vite\"","build":"tsc --noEmit && vite build","start":"tsx server/index.ts","pedidos":"tsx server/pedidos.ts"},
-"dependencies":{"better-sqlite3":"^12.4.1","express":"^5.1.0","react":"^18.3.1","react-dom":"^18.3.1","react-router-dom":"^6.28.0","tsx":"^4.19.0"},
-"devDependencies":{"@types/better-sqlite3":"^7.6.12","@types/express":"^5.0.0","@types/node":"^22.0.0","@types/react":"^18.3.12","@types/react-dom":"^18.3.1","@vitejs/plugin-react":"^4.3.4","concurrently":"^9.1.0","typescript":"^5.6.3","vite":"^6.0.0"}}
+{
+  "name": "cafe-app",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n api,web \"tsx watch server/index.ts\" \"vite\"",
+    "build": "tsc --noEmit && vite build",
+    "start": "tsx server/index.ts",
+    "pedidos": "tsx server/pedidos-cli.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "express": "^5.1.0",
+    "framer-motion": "^11.15.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "tsx": "^4.19.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0"
+  }
+}

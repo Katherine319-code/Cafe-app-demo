@@ -1,0 +1,49 @@
+/* ============================================================
+   FILA DEL CARRITO
+   ============================================================ */
+
+.linea-carrito {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas:
+    'emoji info subtotal'
+    'emoji control control';
+  align-items: center;
+  gap: var(--espacio-1) var(--espacio-3);
+  margin-bottom: var(--espacio-3);
+  padding: var(--espacio-3);
+  border-radius: var(--radio-medio);
+  background: rgba(255, 255, 255, 0.55);
+  overflow: hidden;
+}
+
+.linea-carrito__emoji {
+  grid-area: emoji;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radio-chico);
+  font-size: 1.8rem;
+  background: var(--color-crema-oscuro);
+}
+
+.linea-carrito__info {
+  grid-area: info;
+  display: flex;
+  flex-direction: column;
+}
+
+.linea-carrito__info small {
+  color: var(--texto-suave);
+}
+
+.linea-carrito__subtotal {
+  grid-area: subtotal;
+  font-weight: 700;
+}
+
+.linea-carrito .control-cantidad {
+  grid-area: control;
+  justify-self: end;
+}

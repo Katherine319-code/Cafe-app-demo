@@ -1,0 +1,61 @@
+/* ============================================================
+   SELECTOR SEGMENTADO
+   ============================================================ */
+
+.segmentado {
+  display: inline-flex;
+  gap: var(--espacio-1);
+  padding: 5px;
+  max-width: 100%;
+  border-radius: var(--radio-pildora);
+  background: var(--vidrio-fondo);
+  border: 1px solid var(--vidrio-borde);
+  box-shadow: var(--sombra-suave);
+  -webkit-backdrop-filter: var(--vidrio-desenfoque);
+  backdrop-filter: var(--vidrio-desenfoque);
+}
+
+.segmentado--pildoras {
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.segmentado--pildoras::-webkit-scrollbar {
+  display: none;
+}
+
+.segmentado__opcion {
+  position: relative;
+  flex-shrink: 0;
+  padding: 9px 20px;
+  border: 0;
+  border-radius: var(--radio-pildora);
+  font-weight: 700;
+  color: var(--texto-suave);
+  background: transparent;
+  transition: color var(--tiempo-medio) var(--curva-suave);
+}
+
+.segmentado__opcion:hover {
+  color: var(--texto);
+}
+
+.segmentado__opcion--activa {
+  color: var(--texto-claro);
+}
+
+.segmentado__pildora {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radio-pildora);
+  background: linear-gradient(135deg, var(--color-cafe), var(--color-espresso));
+  box-shadow: 0 4px 12px rgba(43, 26, 16, 0.35);
+}
+
+.segmentado__etiqueta {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espacio-2);
+}

@@ -1,0 +1,62 @@
+/* ============================================================
+   BOTÓN
+   ============================================================ */
+
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espacio-2);
+  padding: 10px 20px;
+  border: 0;
+  border-radius: var(--radio-pildora);
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color var(--tiempo-medio) var(--curva-suave),
+    box-shadow var(--tiempo-medio) var(--curva-suave),
+    transform var(--tiempo-rapido) var(--curva-suave);
+}
+
+.boton:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* ---------- Variantes ---------- */
+.boton--principal {
+  color: var(--texto-claro);
+  background: linear-gradient(135deg, var(--color-cafe), var(--color-espresso));
+  box-shadow: 0 6px 18px rgba(43, 26, 16, 0.35);
+}
+
+.boton--principal:hover:not(:disabled) {
+  box-shadow: 0 10px 26px rgba(43, 26, 16, 0.45);
+}
+
+.boton--secundario {
+  color: var(--color-espresso);
+  background: linear-gradient(135deg, #ffc46b, var(--color-ambar));
+  box-shadow: 0 6px 18px rgba(217, 138, 34, 0.4);
+}
+
+.boton--secundario:hover:not(:disabled) {
+  box-shadow: 0 10px 26px rgba(217, 138, 34, 0.55);
+}
+
+.boton--fantasma {
+  color: var(--texto);
+  background: rgba(43, 26, 16, 0.07);
+}
+
+.boton--fantasma:hover:not(:disabled) {
+  background: rgba(43, 26, 16, 0.14);
+}
+
+/* ---------- Tamaño ---------- */
+.boton--grande {
+  padding: 15px 30px;
+  font-size: 1.1rem;
+}

@@ -1,0 +1,9 @@
+/* ============================================================
+   Punto de entrada de los estilos globales
+   (cada componente importa su propio .css)
+   ============================================================ */
+
+@import './tokens.css';
+@import './base.css';
+@import './animations.css';
+@import './layout.css';

@@ -1,0 +1,118 @@
+/* ============================================================
+   PÁGINA DE INICIO
+   ============================================================ */
+
+/* ---------- Tarjeta principal ---------- */
+.inicio__hero {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-6);
+  padding: var(--espacio-6);
+}
+
+.inicio__logo {
+  flex-shrink: 0;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: var(--sombra-media);
+  animation: flotar 6s ease-in-out infinite;
+}
+
+.inicio__hero h1 {
+  margin-bottom: var(--espacio-3);
+}
+
+.inicio__hero p {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+/* ---------- Opciones: domicilio o local ---------- */
+.inicio__opciones {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--espacio-5);
+}
+
+.inicio__opcion {
+  display: grid;
+  gap: var(--espacio-2);
+  justify-items: start;
+  padding: var(--espacio-6);
+  text-align: left;
+  cursor: pointer;
+  transition: box-shadow var(--tiempo-medio) var(--curva-suave);
+}
+
+.inicio__opcion:hover {
+  box-shadow: var(--sombra-fuerte);
+}
+
+.inicio__icono {
+  font-size: 3.2rem;
+  line-height: 1;
+  transition: transform var(--tiempo-lento) var(--curva-rebote);
+}
+
+.inicio__opcion:hover .inicio__icono {
+  transform: scale(1.2) rotate(-8deg);
+}
+
+.inicio__titulo {
+  font-family: var(--fuente-titulos);
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.inicio__flecha {
+  margin-top: var(--espacio-3);
+  font-weight: 700;
+  color: var(--color-madera);
+  transition: transform var(--tiempo-medio) var(--curva-suave);
+}
+
+.inicio__opcion:hover .inicio__flecha {
+  transform: translateX(8px);
+}
+
+/* ---------- Cómo pedir ---------- */
+.inicio__pasos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--espacio-5);
+}
+
+.inicio__pasos ol {
+  margin: 0;
+  padding-left: 1.3em;
+}
+
+.inicio__pasos li {
+  margin-bottom: var(--espacio-2);
+}
+
+.inicio__pasos li::marker {
+  font-weight: 700;
+  color: var(--color-madera);
+}
+
+/* ---------- Celulares ---------- */
+@media (max-width: 760px) {
+  .inicio__hero {
+    flex-direction: column;
+    text-align: center;
+    padding: var(--espacio-5);
+  }
+
+  .inicio__logo {
+    width: 120px;
+    height: 120px;
+  }
+
+  .inicio__opciones,
+  .inicio__pasos {
+    grid-template-columns: 1fr;
+  }
+}

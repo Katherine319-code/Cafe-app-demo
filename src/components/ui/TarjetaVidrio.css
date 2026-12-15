@@ -1,0 +1,17 @@
+/* ============================================================
+   TARJETA DE VIDRIO
+   ============================================================ */
+
+.tarjeta-vidrio {
+  padding: var(--espacio-5);
+}
+
+.tarjeta-vidrio > :last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 560px) {
+  .tarjeta-vidrio {
+    padding: var(--espacio-4);
+  }
+}

@@ -1,0 +1,50 @@
+/* ============================================================
+   ANIMACIONES COMPARTIDAS (keyframes)
+   Las transiciones de página, tarjetas y paneles las hace
+   Framer Motion; aquí quedan las animaciones en CSS puro.
+   ============================================================ */
+
+@keyframes zoom-lento {
+  from {
+    transform: scale(1.02);
+  }
+  to {
+    transform: scale(1.12);
+  }
+}
+
+@keyframes aparecer-desenfoque {
+  from {
+    opacity: 0;
+    filter: blur(18px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+@keyframes flotar {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(2deg);
+  }
+}
+
+@keyframes brillo {
+  from {
+    background-position: -200% 0;
+  }
+  to {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}

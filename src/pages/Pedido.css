@@ -1,0 +1,47 @@
+/* ============================================================
+   PÁGINA DEL PEDIDO
+   ============================================================ */
+
+.pedido__columnas {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: var(--espacio-5);
+  align-items: start;
+}
+
+.pedido__lista {
+  margin: 0 0 var(--espacio-4);
+  padding: 0;
+  list-style: none;
+}
+
+/* ---------- Pedido vacío ---------- */
+.pedido__vacio {
+  display: grid;
+  gap: var(--espacio-3);
+  justify-items: center;
+  max-width: 520px;
+  margin: var(--espacio-6) auto;
+  padding: var(--espacio-7) var(--espacio-5);
+  text-align: center;
+}
+
+.pedido__vacio > span {
+  font-size: 4rem;
+  animation: flotar 5s ease-in-out infinite;
+}
+
+.pedido__vacio h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.pedido__vacio p {
+  margin: 0 0 var(--espacio-3);
+}
+
+@media (max-width: 860px) {
+  .pedido__columnas {
+    grid-template-columns: 1fr;
+  }
+}

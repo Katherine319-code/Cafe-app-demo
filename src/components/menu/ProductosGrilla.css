@@ -1,0 +1,22 @@
+/* ============================================================
+   GRILLA DE PRODUCTOS
+   ============================================================ */
+
+.productos-grilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--espacio-5);
+}
+
+@media (max-width: 560px) {
+  .productos-grilla {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--espacio-3);
+  }
+}
+
+@media (max-width: 400px) {
+  .productos-grilla {
+    grid-template-columns: 1fr;
+  }
+}

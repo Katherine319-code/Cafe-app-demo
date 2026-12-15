@@ -1,0 +1,41 @@
+/* ============================================================
+   CONTROL DE CANTIDAD
+   ============================================================ */
+
+.control-cantidad {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espacio-1);
+  padding: 4px;
+  border-radius: var(--radio-pildora);
+  background: rgba(43, 26, 16, 0.08);
+}
+
+.control-cantidad button {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  line-height: 1;
+  font-weight: 700;
+  color: var(--texto-claro);
+  background: var(--color-cafe);
+  transition: background-color var(--tiempo-rapido) var(--curva-suave);
+}
+
+.control-cantidad button:hover {
+  background: var(--color-madera);
+}
+
+.control-cantidad__numero {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  min-width: 34px;
+  height: 34px;
+  font-weight: 700;
+  overflow: hidden;
+}

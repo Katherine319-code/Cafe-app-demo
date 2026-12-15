@@ -1,0 +1,53 @@
+/* ============================================================
+   ESTILOS COMPARTIDOS DE LOS FORMULARIOS
+   ============================================================ */
+
+.formulario {
+  display: grid;
+  gap: var(--espacio-4);
+}
+
+.formulario h2 {
+  margin-bottom: 0;
+}
+
+.campo {
+  display: grid;
+  gap: 6px;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border: 2px solid transparent;
+  border-radius: var(--radio-chico);
+  font-weight: 400;
+  background: rgba(255, 255, 255, 0.75);
+  box-shadow: inset 0 1px 3px rgba(43, 26, 16, 0.12);
+  transition:
+    border-color var(--tiempo-medio) var(--curva-suave),
+    background-color var(--tiempo-medio) var(--curva-suave),
+    box-shadow var(--tiempo-medio) var(--curva-suave);
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  outline: none;
+  border-color: var(--color-ambar);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(240, 163, 64, 0.25);
+}
+
+.campo textarea {
+  resize: vertical;
+}
+
+.formulario__error {
+  min-height: 1.5em;
+  margin: 0;
+  font-weight: 700;
+  color: var(--color-error);
+}

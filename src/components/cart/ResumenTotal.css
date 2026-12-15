@@ -1,0 +1,17 @@
+/* ============================================================
+   TOTAL DEL PEDIDO
+   ============================================================ */
+
+.resumen-total {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--espacio-3);
+  padding-top: var(--espacio-4);
+  border-top: 2px dashed rgba(90, 58, 34, 0.35);
+}
+
+.resumen-total strong {
+  font-family: var(--fuente-titulos);
+  font-size: 1.7rem;
+}

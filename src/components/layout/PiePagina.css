@@ -1,0 +1,21 @@
+/* ============================================================
+   PIE DE PÁGINA
+   ============================================================ */
+
+.pie-pagina {
+  padding: var(--espacio-5) var(--espacio-4);
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--texto-claro);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6);
+}
+
+.pie-pagina p {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .pie-pagina {
+    padding-bottom: calc(var(--alto-bottom-nav) + var(--espacio-4));
+  }
+}

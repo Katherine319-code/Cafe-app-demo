@@ -1,0 +1,49 @@
+/* ============================================================
+   LAYOUT GENERAL
+   Contenedor principal de las páginas.
+   ============================================================ */
+
+.app {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.app__contenido {
+  flex: 1;
+  width: min(var(--ancho-maximo), 100% - 32px);
+  margin: var(--espacio-5) auto var(--espacio-7);
+}
+
+.pagina {
+  display: grid;
+  gap: var(--espacio-5);
+  align-content: start;
+}
+
+.pagina__encabezado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--espacio-4);
+  color: var(--texto-claro);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+.pagina__encabezado h1 {
+  margin: 0;
+}
+
+.pagina__encabezado p {
+  margin: var(--espacio-2) 0 0;
+  max-width: 46ch;
+  opacity: 0.92;
+}
+
+/* En celular dejamos espacio para la barra inferior */
+@media (max-width: 760px) {
+  .app__contenido {
+    margin-bottom: calc(var(--alto-bottom-nav) + var(--espacio-7));
+  }
+}

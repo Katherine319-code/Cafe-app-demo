@@ -1,0 +1,67 @@
+/* ============================================================
+   TOKENS DE DISEÑO
+   Colores, tamaños, sombras y tiempos que usa toda la app.
+   Si quieres cambiar el look, empieza por aquí.
+   ============================================================ */
+
+:root {
+  /* ---------- Paleta (sacada de la foto del café) ---------- */
+  --color-crema: #fbf3e4;
+  --color-crema-oscuro: #f1e2c6;
+  --color-espresso: #2b1a10;
+  --color-cafe: #5a3a22;
+  --color-madera: #8a4f1f;
+  --color-ambar: #f0a340;
+  --color-ambar-oscuro: #d98a22;
+  --color-salvia: #4f7a3f;
+  --color-error: #a3261a;
+
+  /* ---------- Texto ---------- */
+  --texto: #2f1d10;
+  --texto-suave: #6b5340;
+  --texto-claro: #fff8ec;
+
+  /* ---------- Vidrio (glassmorphism) ---------- */
+  --vidrio-fondo: rgba(255, 249, 238, 0.8);
+  --vidrio-fondo-fuerte: rgba(255, 249, 238, 0.92);
+  --vidrio-borde: rgba(255, 255, 255, 0.6);
+  --vidrio-oscuro: rgba(36, 22, 13, 0.7);
+  --vidrio-desenfoque: blur(18px) saturate(1.3);
+
+  /* ---------- Tipografía ---------- */
+  --fuente-titulos: 'Fraunces', Georgia, serif;
+  --fuente-texto: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* ---------- Espacios ---------- */
+  --espacio-1: 4px;
+  --espacio-2: 8px;
+  --espacio-3: 12px;
+  --espacio-4: 16px;
+  --espacio-5: 24px;
+  --espacio-6: 32px;
+  --espacio-7: 48px;
+  --espacio-8: 72px;
+
+  /* ---------- Bordes redondeados ---------- */
+  --radio-chico: 12px;
+  --radio-medio: 20px;
+  --radio-grande: 28px;
+  --radio-pildora: 999px;
+
+  /* ---------- Sombras ---------- */
+  --sombra-suave: 0 4px 16px rgba(43, 26, 16, 0.12);
+  --sombra-media: 0 12px 32px rgba(43, 26, 16, 0.2);
+  --sombra-fuerte: 0 24px 60px rgba(43, 26, 16, 0.35);
+
+  /* ---------- Tiempos y curvas de las transiciones ---------- */
+  --tiempo-rapido: 160ms;
+  --tiempo-medio: 280ms;
+  --tiempo-lento: 520ms;
+  --curva-suave: cubic-bezier(0.22, 1, 0.36, 1);
+  --curva-rebote: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ---------- Medidas de la página ---------- */
+  --ancho-maximo: 1120px;
+  --alto-navbar: 68px;
+  --alto-bottom-nav: 72px;
+}

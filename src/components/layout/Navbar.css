@@ -1,0 +1,116 @@
+/* ============================================================
+   BARRA SUPERIOR
+   ============================================================ */
+
+.navbar {
+  position: sticky;
+  top: 12px;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-4);
+  width: min(var(--ancho-maximo), 100% - 32px);
+  height: var(--alto-navbar);
+  margin: 12px auto 0;
+  padding: 0 var(--espacio-4) 0 var(--espacio-3);
+  border-radius: var(--radio-pildora);
+}
+
+/* ---------- Marca ---------- */
+.navbar__marca {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-3);
+  font-family: var(--fuente-titulos);
+  font-size: 1.35rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.navbar__marca img {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(43, 26, 16, 0.35);
+  transition: transform var(--tiempo-lento) var(--curva-rebote);
+}
+
+.navbar__marca:hover img {
+  transform: rotate(-12deg) scale(1.08);
+}
+
+/* ---------- Enlaces ---------- */
+.navbar__enlaces {
+  display: flex;
+  gap: var(--espacio-1);
+}
+
+.navbar__enlace {
+  position: relative;
+  padding: 9px 20px;
+  border-radius: var(--radio-pildora);
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--texto-suave);
+  transition: color var(--tiempo-medio) var(--curva-suave);
+}
+
+.navbar__enlace:hover {
+  color: var(--texto);
+}
+
+.navbar__enlace.active {
+  color: var(--texto-claro);
+}
+
+.navbar__activo {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radio-pildora);
+  background: linear-gradient(135deg, var(--color-cafe), var(--color-espresso));
+}
+
+.navbar__texto {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- Botón del carrito ---------- */
+.navbar__carrito {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 0;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  background: linear-gradient(135deg, #ffc46b, var(--color-ambar));
+  box-shadow: 0 4px 14px rgba(217, 138, 34, 0.5);
+}
+
+.navbar__contador {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  display: grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  border-radius: var(--radio-pildora);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--texto-claro);
+  background: var(--color-espresso);
+  border: 2px solid var(--color-crema);
+}
+
+/* En celular los enlaces pasan a la barra inferior */
+@media (max-width: 760px) {
+  .navbar__enlaces {
+    display: none;
+  }
+}

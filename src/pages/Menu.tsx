@@ -1,25 +1,27 @@
-import { Link } from 'react-router-dom';
-import { useCart } from '../cart';
-import { money, products } from '../data';
+import { useState } from 'react';
+import { BarraCarritoFlotante } from '../components/cart/BarraCarritoFlotante';
+import { CategoriasTabs, FiltroCategoria } from '../components/menu/CategoriasTabs';
+import { ProductosGrilla } from '../components/menu/ProductosGrilla';
+import { SelectorModo } from '../components/order/SelectorModo';
+import { useModo } from '../context/ModoContext';
 
 export default function Menu() {
-  const { change, items, count, total } = useCart();
-  const categories = [...new Set(products.map(p => p.category))];
-  return (<div className="leather book">
-    <h1>Menú</h1>
-    <div className="paper">
-      {categories.map(c => (<section key={c}>
-        <h2>{c}</h2>
-        {products.filter(p => p.category === c).map(p => (
-          <div className="row" key={p.id}>
-            <div><strong>{p.name}</strong><small>{p.desc}</small></div>
-            <span>{money(p.price)}</span>
-            <button className="btn" onClick={() => change(p.id, 1)} aria-label={`Agregar ${p.name}`}>
-              Agregar{items.find(i => i.id === p.id) ? ` (${items.find(i => i.id === p.id)!.quantity})` : ''}
-            </button>
-          </div>))}
-      </section>))}
-    </div>
-    {count > 0 && <Link className="btn" to="/pedido">Ir al pedido: {money(total)}</Link>}
-  </div>);
+  const [filtro, setFiltro] = useState<FiltroCategoria>('Todo');
+  const { modo } = useModo();
+
+  return (
+    <>
+      <div className="pagina__encabezado">
+        <div>
+          <h1>Menú</h1>
+          <p>{modo === 'domicilio' ? 'Pide y te lo llevamos a donde estés.' : 'Elige lo que se te antoje y te lo llevamos a tu mesa.'}</p>
+        </div>
+        <SelectorModo />
+      </div>
+
+      <CategoriasTabs valor={filtro} onCambiar={setFiltro} />
+      <ProductosGrilla filtro={filtro} />
+      <BarraCarritoFlotante />
+    </>
+  );
 }
